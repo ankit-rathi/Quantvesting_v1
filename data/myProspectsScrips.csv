@@ -162,7 +162,7 @@ KPIGREEN,,MH,ATH,D,1,1,144,H,POWER,1,SC,,,MH,
 LALPATHLAB,3545,X40N,NTT,W,1,1,84,X,HEALTHCARE,,NC,12,,X40N,Diagnostic leader with strong brand recall and expansion potential in organized healthcare.
 LAOPALA,464,AR,NTT,D,1,0,154,H,CERAMICS,1,SC,-50,,AR,Niche glassware manufacturer with steady growth and limited competition.
 LICHSGFIN,692,AR,ATH,W,1,1,262,L,FINANCE,,NC,,,AR/X5K,PSU-backed housing finance company with sluggish growth and high competition.
-LICI,983,XY25,NTT,W,1,0,39,H,INSURANCE,,NC,202,,XY25/X5K,India's largest insurer with strong market share but governance challenges as a PSU.
+LICI,983,XY25,ATH,W,1,0,39,H,INSURANCE,,NC,202,,XY25/X5K,India's largest insurer with strong market share but governance challenges as a PSU.
 LT,,XY25,ATH,W,1,1,27,X,ENGINEERING,,DC,,,XY25/X40/X200/X5K,Engineering and infrastructure leader with excellent execution and strong global footprint.
 LTM,7000,X200,ATH,W,1,0,42,H,IT,,NC,7,,X200,Leading IT services firm with strong growth and focus on digital transformation.
 LUPIN,,,,,1,0,189,M,PHARMA,,NC,,,,Strong pharma player but faces margin pressure and regulatory challenges.
@@ -236,7 +236,7 @@ SHARDACROP,,XR,ATH,D,1,0,239,M,CHEMICALS,,SC,,,XR,Agrochemical player with a str
 SHREECEM,,,ATH,,1,0,128,H,CEMENT,,DC,,,,Premium cement player with excellent cost efficiency and strong brand.
 SHRIRAMFIN,,X5K,ATH,D,1,0,115,M,FINANCE,,NC,,,X5K,
 SIEMENS,4125,AR,NTT,D,1,0,51,H,ELECTRICAL,,SC,,,AR,Leader in industrial automation and infrastructure with consistent growth and innovation.
-SIS,528,OX40N,NTT,W,1,0,168,H,MISC,1,NC,-28,,OX40N,Leading security services company with strong growth but low margins.
+SIS,528,OX40N,ATH,W,1,0,168,H,MISC,1,NC,-28,,OX40N,Leading security services company with strong growth but low margins.
 SONACOMS,1006,AR,ATH,W,1,0,193,M,AUTO,,DC,-8,,AR,Auto component leader with innovative products but cyclical industry exposure.
 SONATSOFTW,,MGC,ATH,W,1,0,138,H,IT,,NC,,,MGC,IT services player with strong focus on niche verticals and excellent financial performance.
 SPORTKING,948.65,AR,ATH,W,1,0,285,L,TEXTILES,,DC,-68,,AR,Niche textile player but operates in a commoditized and cyclical industry.
@@ -263,7 +263,7 @@ TITAN,4713,X40,ATH,D,1,1,15,X,JEWELLERY,,DC,,,X40,Market leader in jewelry and w
 TMPV,600,XY24,NTT,D,1,1,4,X,AUTO,1,DC,-49,,XY24/X5K/X40N,Improving fundamentals driven by EV focus but cyclical nature of auto industry remains.
 TORNTPHARM,,,ATH,,1,0,46,H,PHARMA,,NC,,,,Pharma leader with focus on branded generics and strong financials.
 TRIDENT,48,XR,NTT,W,1,0,223,M,TEXTILES,1,DC,-16,,XR,Integrated textile player with improving fundamentals but cyclical industry exposure.
-TTKPRESTIG,770,OX40N,NTT,W,1,0,250,M,DURABLES,1,DC,1,,OX40N,Kitchen appliance leader with strong brand presence and consistent growth.
+TTKPRESTIG,770,OX40N,ATH,W,1,0,250,M,DURABLES,1,DC,1,,OX40N,Kitchen appliance leader with strong brand presence and consistent growth.
 TV18BRDCST,,XR,ATH,D,1,0,,L,ENTERTAINMENT,,DC,,,XR,Media player with fluctuating revenues and limited pricing power.
 UBL,,X40N,ATH,D,1,1,75,X,FMCG,,NC,,,X40N,
 UJJIVANSFB,60,OX40N,NTT,W,1,0,177,H,BANKS,,NC,-27,,OX40N,Similar to UJJIVAN with challenges in scaling up and sustaining profitability.
